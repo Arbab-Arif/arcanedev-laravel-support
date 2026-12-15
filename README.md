@@ -1,3 +1,15 @@
+# ARCANEDEV Support · Laravel utilities
+
+Start with [helpers.php](helpers.php) for global functions. The [routing](src/Routing/), [database](src/Database/) and [console](src/Console/) folders group the framework-specific utilities.
+
+For a change to a helper, check its consumers and add a regression case under [tests](tests/). With compatible Composer dependencies installed, run `vendor/bin/phpunit` from the repository root.
+
+## Project origin
+
+This is a fork of [ARCANEDEV/Support](https://github.com/ARCANEDEV/Support). Credit for the original code and examples belongs to the upstream contributors. Follow the upstream project for current releases and support.
+
+---
+
 # Support [![Packagist License][badge_license]](LICENSE.md) [![For Laravel 5][badge_laravel]][link-github-repo]
 
 [![Github Workflow Status][badge_build]][link-github-status]
